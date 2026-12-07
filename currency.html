@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESHTERAK - Currency Rates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="currency-page">
+
+    <header class="currency-header">
+        <a href="index.html" class="back-button">❮</a>
+
+        <div>
+            <h2>ESHTERAK</h2>
+            <p>Buy Together, Pay Less!</p>
+        </div>
+    </header>
+
+    <main class="currency-container">
+
+        <h2>Currency Rates</h2>
+        <p>Check the latest exchange rates</p>
+
+        <div id="loading">Loading exchange rates...</div>
+
+        <div id="currencyResults"></div>
+
+        <p id="rateDate"></p>
+
+        <button id="refreshRates">
+            Refresh Rates
+        </button>
+
+        <p id="errorMessage"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
