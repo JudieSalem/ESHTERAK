@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cost Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="back-button">❮</a>
+        <h1>Cost Calculator</h1>
+    </header>
+    <main class="container">
+        <section class="info-card">
+            <h2>
+                Total Price: <span id="totalPrice">200</span> EGP
+            </h2>
+            <h2>
+                Total Quantity: <span id="totalQuantity">10</span>
+            </h2>
+        </section>
+        <section class="info-card unit-card">
+            <h2>
+                Price Per Unit: <span id="unitPrice">20</span> EGP
+            </h2>
+        </section>
+        <h2 class="participants-title">Participants:</h2>
+        <section class="participant-row">
+            <h2>You:</h2>
+            <div class="quantity-control">
+                <button id="minusButton">−</button>
+                <span id="yourQuantity">1</span>
+                <button id="plusButton">+</button>
+            </div>
+            <h2>= <span id="yourCost">20</span> EGP</h2>
+        </section>
+        <section class="participant-row">
+            <h2>Others:</h2>
+            <span class="others-quantity" id="othersQuantity">9</span>
+            <h2>= <span id="othersCost">180</span> EGP</h2>
+        </section>
+        <section class="your-total-card">
+            <h1>Your Total</h1>
+            <h2 id="finalTotal">20 EGP</h2>
+        </section>
+    </main>
+    <script src="calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    width: 390px;
+    min-height: 844px;
+    margin: 25px auto;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family: 'Pirata One', serif;
+}
+.header {
+    width: 100%;
+    height: 125px;
+    background-color: #08bac5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 10px;
+}
+.header h1 {
+    font-size: 35px;
+    white-space: nowrap;
+    text-align: center;
+}
+.back-button {
+    position: absolute;
+    left: 12px;
+    font-size: 42px;
+    color: black;
+    text-decoration: none;
+}
+.container {
+    width: 100%;
+    padding: 20px 10px;
+}
+.info-card {
+    width: 100%;
+    height: 84px;
+    background-color: #b08768;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 8px;
+}
+.info-card h2 {
+    font-size: 22px;
+    margin: 2px;
+    white-space: nowrap;
+}
+.unit-card {
+    height: 88px;
+}
+.participants-title {
+    font-size: 28px;
+
+    margin-top: 24px;
+    margin-bottom: 20px;
+}
+.participant-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    margin-bottom: 22px;
+    flex-wrap: nowrap;
+}
+.participant-row h2 {
+    font-size: 22px;
+    white-space: nowrap;
+}
+.quantity-control {
+    background-color: #b08768;
+    border-radius: 30px;
+    width: 108px;
+    height: 31px;
+    min-width: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.quantity-control button {
+    background: transparent;
+    border: none;
+    font-size: 23px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+}
+.quantity-control button:hover {
+    color: white;
+}
+.quantity-control span {
+    font-size: 19px;
+}
+.others-quantity {
+    background-color: #b08768;
+    border-radius: 12px;
+    min-width: 55px;
+    text-align: center;
+    padding: 7px 10px;
+    font-size: 19px;
+}
+.your-total-card {
+    width: 100%;
+    height: 105px;
+    background-color: #b08768;
+    border-radius: 12px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.your-total-card h1 {
+    font-size: 43px;
+}
+.your-total-card h2 {
+    font-size: 25px;
+    margin-top: 5px;
+}
+.info-card,
+.your-total-card {
+    transition: transform 0.3s ease;
+}
+.info-card:hover,
+.your-total-card:hover {
+    transform: scale(1.015);
+}
+@media (max-width: 410px) {
+    body {
+        width: 100%;
+        margin: 0 auto;
+    }
+}
