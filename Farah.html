@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESHTERAK - Order Details</title>
+    <link rel="stylesheet" href="farah.css">
+    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap" rel="stylesheet">
+    <script src="farah.js" defer></script>
+</head>
+<body>
+
+    <div class="phone">
+
+        <header class="header">
+            <a href="#" class="back-arrow" onclick="history.back(); return false;">&#10094;</a>
+            <h1>Order Details</h1>
+        </header>
+
+        <main class="content">
+
+            <section class="product-card">
+
+                <div class="milk-carton" role="img" aria-label="Almarai milk carton"></div>
+
+                <div class="product-info">
+                    <p>Milk (10L)</p>
+                    <p>200 EGP</p>
+                    <p>Quantity: 10</p>
+                    <p>Joined: <span id="joined">6</span></p>
+                    <p>Remaining: <span id="remaining">4</span></p>
+                </div>
+
+            </section>
+
+            <h2 class="quantity-title">Select Quantity</h2>
+
+            <div class="quantity-selector">
+                <button type="button" id="minus">−</button>
+                <span id="quantity">1</span>
+                <button type="button" id="plus">+</button>
+            </div>
+
+            <p class="estimated-price">
+                Your estimated price: <span id="price">200</span>EGP
+            </p>
+
+            <button type="button" id="join-order">Join Order</button>
+
+            <p id="message"></p>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
