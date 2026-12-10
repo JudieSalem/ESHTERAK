@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESHTERAK - Homepage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="phone">
+        <header class="home-header">
+            <button class="header-icon" id="menuBtn">☰</button>
+            <div class="brand">
+                <h1>ESHTERAK</h1>
+                <p>Buy Together, Pay Less!</p>
+            </div>
+            <a href="register.html" class="header-icon profile-icon">
+    <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <circle cx="12" cy="9" r="3.2" />
+        <path d="M5.5 19c1.3-3.2 3.5-4.8 6.5-4.8s5.2 1.6 6.5 4.8" />
+    </svg>
+</a>
+        </header>
+
+        <section class="home-content">
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Search for products...">
+            </div>
+
+            <div class="categories">
+                <button class="category" data-category="Groceries">
+                    <span>🛍️</span>
+                    <small>Groceries</small>
+                </button>
+                <button class="category" data-category="Food">
+                    <span>🍽️</span>
+                    <small>Food</small>
+                </button>
+                <button class="category" data-category="Household">
+                    <span>🏠</span>
+                    <small>Household</small>
+                </button>
+                <button class="category" data-category="More">
+                    <span>•••</span>
+                    <small>More</small>
+                </button>
+            </div>
+
+            <div class="section-heading">
+                <h2>Nearby Bulk Orders</h2>
+                <a href="#orders">See all ›</a>
+            </div>
+
+            <section id="orders">
+                <div class="order-card" data-name="Apples" data-category="Groceries">
+                    <div class="product-image">🍎</div>
+                    <div class="order-info">
+                        <h3>Apples (5kg)</h3>
+                        <p>120 EGP</p>
+                        <small>3/6 joined</small>
+                    </div>
+                    <span class="order-arrow">›</span>
+                </div>
+
+                <p class="no-results" id="noResults" hidden>No products found.</p>
+            </section>
+
+            <button class="main-button" id="createOrderBtn">Create an order</button>
+        </section>
+
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item active">
+                <span>⌂</span>
+                <small>Home</small>
+            </a>
+            <a href="#searchInput" class="nav-item">
+                <span>⌕</span>
+                <small>Search</small>
+            </a>
+            <a href="#" class="nav-item" id="notificationsBtn">
+                <span>
+    <svg viewBox="0 0 24 24">
+        <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+        <path d="M10 21h4" />
+    </svg>
+</span>
+                <small>Notifications</small>
+            </a>
+            <a href="register.html" class="nav-item">
+                <span>
+    <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <circle cx="12" cy="9" r="3.2" />
+        <path d="M5.5 19c1.3-3.2 3.5-4.8 6.5-4.8s5.2 1.6 6.5 4.8" />
+    </svg>
+</span>
+                <small>Profile</small>
+            </a>
+        </nav>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

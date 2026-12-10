@@ -1,0 +1,649 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #17100b;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.phone {
+    width: 100%;
+    max-width: 300px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #ffffff;
+    position: relative;
+    padding-bottom: 75px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.home-header {
+    height: 90px;
+    background: #05b8bd;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 12px 10px;
+    position: relative;
+}
+
+.brand {
+    text-align: center;
+    flex: 1;
+}
+
+.brand h1 {
+    font-size: 29px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.brand p {
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.header-icon {
+    color: #071c1c;
+    text-decoration: none;
+    background: transparent;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    width: 30px;
+    text-align: center;
+}
+
+.profile-icon {
+    border: none;
+    border-radius: 0;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+}
+
+.profile-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: #071c1c;
+    stroke-width: 1.8;
+}
+
+
+.home-content {
+    padding: 18px 7px 100px;
+}
+
+.search-box {
+    height: 34px;
+    background: #b28a69;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.search-box span {
+    font-size: 22px;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: #17100b;
+}
+
+.search-box input::placeholder {
+    color: #17100b;
+    opacity: 1;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+.category {
+    background: #ffffff;
+    border: 1px solid #dedede;
+    border-radius: 9px;
+    height: 76px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.category span {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.category small {
+    font-size: 9px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 2px 14px;
+}
+
+.section-heading h2 {
+    font-size: 16px;
+}
+
+.section-heading a {
+    color: #17100b;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.order-card {
+    margin: 0 8px;
+    min-height: 76px;
+    background: #b28a69;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.product-image {
+    width: 65px;
+    text-align: center;
+    font-size: 38px;
+}
+
+.order-info {
+    flex: 1;
+}
+
+.order-info h3 {
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.order-info p {
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.order-info small {
+    font-size: 10px;
+}
+
+.order-arrow {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.no-results {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.main-button {
+    width: calc(100% - 16px);
+    margin: 45px 8px 0;
+    height: 45px;
+    background: #b28a69;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 68px;
+    border-top: 1px solid #dddddd;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: white;
+}
+
+.nav-item {
+    color: #17100b;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    min-width: 48px;
+}
+
+.nav-item span {
+    font-size: 29px;
+    line-height: 1;
+}
+
+.nav-item small {
+    font-size: 10px;
+}
+
+.nav-item.active {
+    font-weight: bold;
+}
+
+/* Registration page */
+
+.register-page {
+    padding-bottom: 20px;
+}
+
+.register-header {
+    height: 98px;
+    background: #05b8bd;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 8px;
+}
+
+.register-header h1 {
+    font-size: 21px;
+}
+
+.back-button {
+    position: absolute;
+    left: 12px;
+    top: 27px;
+    color: #071c1c;
+    text-decoration: none;
+    font-size: 43px;
+    line-height: 1;
+}
+
+.register-icon {
+    font-size: 48px;
+    line-height: 1;
+    margin-top: 1px;
+}
+
+.register-content {
+    padding: 28px 7px;
+}
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.register-input {
+    height: 47px;
+    border-radius: 9px;
+    background: #b28a69;
+    display: flex;
+    align-items: center;
+    padding: 0 11px;
+    gap: 8px;
+}
+
+.register-input span {
+    font-size: 27px;
+    width: 28px;
+    text-align: center;
+}
+
+.register-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 17px;
+    color: #17100b;
+    min-width: 0;
+}
+
+.register-input input::placeholder {
+    color: #17100b;
+    opacity: 1;
+}
+
+.register-button,
+.login-button {
+    width: 100%;
+    height: 66px;
+    border: none;
+    border-radius: 9px;
+    background: #b28a69;
+    font-size: 29px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-button {
+    margin-top: 6px;
+}
+
+.or-divider {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 28px 12px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.or-divider::before,
+.or-divider::after {
+    content: "";
+    flex: 1;
+    border-top: 2px dashed #17100b;
+}
+
+.login-button {
+    height: 73px;
+    font-size: 23px;
+}
+
+.form-message {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+/* Currency page */
+
+.currency-header {
+    height: 105px;
+    background: #05b8bd;
+    position: relative;
+    text-align: center;
+    padding-top: 8px;
+}
+
+.currency-header h1 {
+    font-size: 29px;
+}
+
+.currency-header p {
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.currency-content {
+    padding: 35px 12px;
+}
+
+.currency-title {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.currency-title h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.currency-title p {
+    font-size: 15px;
+}
+
+.refresh-button {
+    width: 100%;
+    height: 60px;
+    background: #05b8bd;
+    border: none;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.currency-card {
+    background: #b28a69;
+    border-radius: 10px;
+    padding: 14px 12px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.currency-card h3 {
+    font-size: 15px;
+}
+
+.currency-card p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.currency-rate {
+    font-size: 16px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.currency-status {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.rate-date {
+    text-align: center;
+    font-size: 11px;
+    margin: 15px 0;
+}
+
+.currency-back {
+    display: block;
+    text-align: center;
+    color: #17100b;
+    margin-top: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (min-width: 301px) {
+    .phone {
+        min-height: 100vh;
+    }
+}
+.header-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: #071c1c;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+.nav-item svg {
+    width: 25px;
+    height: 25px;
+    display: block;
+    fill: none;
+    stroke: #17100b;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+.nav-item:nth-child(1) svg {
+    transform: scale(1.12);
+}
+
+.nav-item:nth-child(2) svg {
+    transform: scale(1.12);
+}
+
+.nav-item:nth-child(3) svg {
+    transform: scale(0.88);
+}
+
+.nav-item:nth-child(4) svg {
+    transform: scale(0.88);
+}
+
+
+.register-icon svg {
+    width: 55px;
+    height: 55px;
+    fill: none;
+    stroke: #071c1c;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.register-input span {
+    width: 32px;
+    min-width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-input svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: #17100b;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.register-header {
+    height: 105px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 7px;
+    overflow: visible;
+}
+
+.register-header h1 {
+    font-size: 21px;
+    margin: 0;
+}
+
+.register-icon {
+    width: 64px;
+    height: 64px;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-icon svg {
+    width: 64px;
+    height: 64px;
+    display: block;
+    fill: none;
+    stroke: #071c1c;
+    stroke-width: 2.3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.back-button {
+    position: absolute;
+    left: 12px;
+    top: 27px;
+    z-index: 2;
+    text-decoration: none;
+    color: #071c1c;
+    font-size: 43px;
+    line-height: 1;
+}
+
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 68px;
+    border-top: 1px solid #dddddd;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #ffffff;
+}
+
+.nav-item {
+    flex: 1;
+    height: 58px;
+    color: #17100b;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-width: 0;
+}
+
+.nav-item svg {
+    width: 27px;
+    height: 27px;
+    display: block;
+    fill: none;
+    stroke: #17100b;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+.nav-item small {
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.nav-item.active {
+    font-weight: bold;
+}

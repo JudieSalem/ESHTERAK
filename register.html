@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESHTERAK - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="phone register-page">
+     <header class="register-header">
+        <a href="./index.html" class="back-button">‹</a>
+
+    <h1>Sign Up</h1>
+
+    <div class="register-icon">
+        <svg viewBox="0 0 64 64">
+            <circle cx="25" cy="17" r="12"/>
+            <path d="M5 54v-5c0-12 9-21 20-21s20 9 20 21v5z"/>
+            <circle cx="47" cy="45" r="12" fill="#05b8bd"/>
+            <path d="M47 38v14M40 45h14"/>
+        </svg>
+    </div>
+</header>
+
+
+        <section class="register-content">
+
+            <form class="register-form" id="registerForm">
+
+                <label class="register-input">
+                    <span>
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="7" r="4"/>
+                            <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+                        </svg>
+                    </span>
+                    <input type="text" placeholder="Full Name" required>
+                </label>
+
+                <label class="register-input">
+                    <span>
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="4" width="20" height="16" rx="1"/>
+                            <path d="m3 5 9 8 9-8"/>
+                        </svg>
+                    </span>
+                    <input type="email" placeholder="Email Address" required>
+                </label>
+
+                <label class="register-input">
+                    <span>
+                        <svg viewBox="0 0 24 24">
+                            <rect x="4" y="10" width="16" height="12" rx="2"/>
+                            <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                        </svg>
+                    </span>
+                    <input type="password" placeholder="Password" minlength="6" required>
+                </label>
+
+                <label class="register-input">
+                    <span>
+                        <svg viewBox="0 0 24 24">
+                            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/>
+                            <circle cx="12" cy="10" r="2.5"/>
+                        </svg>
+                    </span>
+                    <input type="text" placeholder="Location" required>
+                </label>
+
+                <button type="submit" class="register-button">
+                    Register
+                </button>
+
+            </form>
+
+            <div class="or-divider">
+                <span>OR</span>
+            </div>
+
+            <button type="button" class="login-button" id="loginBtn">
+                LOG IN
+            </button>
+
+            <p class="form-message" id="formMessage"></p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
