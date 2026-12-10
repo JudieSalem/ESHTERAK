@@ -1,0 +1,54 @@
+
+.create-order-body {
+    background: #F7F5F4;
+    font-family: 'Rye', serif;
+}
+
+.create-order-page {
+    width: 326px;
+    min-height: 748px;
+    margin: 20px auto;
+    background: white;
+    border: 1px solid #D0D0D0;
+}
+
+.create-order-page .order-header {
+    height: 98px;
+    background: #00C4CF;
+    border-radius: 10px;
+}
+
+.create-order-page .image-upload,
+.create-order-page .order-field,
+.create-order-page .publish-button {
+    background-color: #AD7E5E;
+    border-radius: 10px;
+}
+
+.create-order-page .image-upload {
+    width: 274px;
+    height: 150px;
+}
+
+.create-order-page .camera-icon {
+    width: 120px;
+    height: 100px;
+}
+
+.create-order-page .order-field {
+    width: 270px;
+    height: 44px;
+    border: none;
+    font-family: 'Rye', serif;
+}
+
+.create-order-page .description-field {
+    height: 93px;
+}
+
+.create-order-page .publish-button {
+    width: 274px;
+    height: 51px;
+    border: none;
+    font-family: 'Rye', serif;
+}

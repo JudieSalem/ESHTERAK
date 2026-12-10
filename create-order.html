@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Co - Create Order</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body.create-order-body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: #F7F5F4;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            font-family: 'Rye', serif;
+        }
+
+        .create-order-page {
+            width: 326px;
+            min-height: 748px;
+            margin: 20px auto;
+            padding: 0 0 12px;
+            background: #FFFFFF;
+            border: 1px solid #D0D0D0;
+            overflow: hidden;
+        }
+
+        .order-header {
+            width: 100%;
+            height: 98px;
+            background: #00C4CF;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .order-header h1 {
+            margin: 0;
+            font-family: 'Rye', serif;
+            font-size: 27px;
+            font-weight: normal;
+            color: #000000;
+        }
+
+        .back-button {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #000000;
+            font-family: Arial, sans-serif;
+            font-size: 45px;
+            font-weight: bold;
+            text-decoration: none;
+            line-height: 1;
+        }
+
+        #orderForm {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .image-upload {
+            width: 274px;
+            height: 150px;
+            flex-shrink: 0;
+            background: #AD7E5E;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        #imagePreview {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .camera-icon {
+            display: block;
+            width: 120px;
+            height: 100px;
+            flex-shrink: 0;
+        }
+
+        #imagePreview span {
+            font-family: 'Rye', serif;
+            font-size: 17px;
+            color: #000000;
+            line-height: 1.2;
+        }
+
+        #imagePreview img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .order-field {
+            width: 270px;
+            height: 44px;
+            flex-shrink: 0;
+            padding: 0 16px;
+            background: #AD7E5E;
+            border: none;
+            border-radius: 10px;
+            outline: none;
+            font-family: 'Rye', serif;
+            font-size: 16px;
+            color: #000000;
+        }
+
+        .order-field::placeholder {
+            color: #000000;
+            opacity: 1;
+        }
+
+        select.order-field {
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .description-field {
+            height: 93px;
+            padding: 25px 16px;
+            resize: none;
+        }
+
+        .deadline-field {
+            cursor: pointer;
+        }
+
+        .publish-button {
+            width: 274px;
+            height: 51px;
+            flex-shrink: 0;
+            background: #AD7E5E;
+            border: none;
+            border-radius: 10px;
+            color: #000000;
+            font-family: 'Rye', serif;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .publish-button:hover {
+            background: #94694D;
+        }
+
+        .order-field:focus {
+            box-shadow: 0 0 0 2px #00C4CF;
+        }
+
+        #formMessage {
+            margin: 0 10px 10px;
+            font-family: Arial, sans-serif;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        @media (max-width: 350px) {
+            .create-order-page {
+                width: 100%;
+                margin: 0;
+            }
+
+            .image-upload,
+            .publish-button {
+                width: 84%;
+            }
+
+            .order-field {
+                width: 83%;
+            }
+        }
+    </style>
+</head>
+
+<body class="create-order-body">
+
+    <main class="create-order-page">
+
+        <header class="order-header">
+            <a href="index.html" class="back-button">&#10094;</a>
+            <h1>Create Order</h1>
+        </header>
+
+        <form id="orderForm">
+
+            <label for="productImage" class="image-upload">
+                <input type="file" id="productImage" accept="image/*" hidden>
+
+                <div id="imagePreview">
+                    <svg class="camera-icon" viewBox="0 0 120 100"
+                         fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15 29 Q15 20 25 20 H39 L46 8 H74 L81 20 H95 Q105 20 105 30 V79 Q105 88 95 88 H25 Q15 88 15 79 Z"
+                              stroke="black" stroke-width="6"
+                              stroke-linejoin="round"/>
+                        <circle cx="60" cy="53" r="23"
+                                stroke="black" stroke-width="6"/>
+                        <circle cx="89" cy="33" r="3" fill="black"/>
+                    </svg>
+                    <span>Add Product Image</span>
+                </div>
+            </label>
+
+            <input type="text" id="productName"
+                   class="order-field" placeholder="Product Name" required>
+
+            <select id="category" class="order-field" required>
+                <option value="" disabled selected>Category</option>
+                <option value="Makeup">Makeup</option>
+                <option value="Skincare">Skincare</option>
+                <option value="Haircare">Haircare</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <textarea id="description"
+                      class="order-field description-field"
+                      placeholder="Description (optional)..."></textarea>
+
+            <input type="number" id="quantity"
+                   class="order-field" placeholder="Total Quantity"
+                   min="1" step="1" required>
+
+            <input type="number" id="price"
+                   class="order-field" placeholder="Total Price"
+                   min="0.01" step="0.01" required>
+
+            <input type="date" id="deadline"
+                   class="order-field deadline-field" required>
+
+            <button type="submit" class="publish-button">
+                Publish Order
+            </button>
+
+            <p id="formMessage" role="status"></p>
+
+        </form>
+
+    </main>
+
+    <script src="create-order.js"></script>
+
+</body>
+</html>
