@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders</title>
+    <link rel="stylesheet" href="shahin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="phone">
+
+        <header class="header">
+            <h1>My Orders</h1>
+            <button class="top-bell" id="bellTop">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                    <path d="M10 21h4"/>
+                </svg>
+            </button>
+        </header>
+
+        <main class="main-content">
+
+            <section class="order-progress">
+
+                <div class="progress-line"></div>
+
+                <div class="progress-step">
+                    <div class="step-circle"></div>
+                    <div class="step-text">
+                        <p>Order placed</p>
+                        <span>(oct 30)</span>
+                    </div>
+                </div>
+
+                <div class="progress-step">
+                    <div class="step-circle confirmed">
+                        <span>✓</span>
+                    </div>
+                    <div class="step-text">
+                        <p>Order Confirmed</p>
+                    </div>
+                </div>
+
+                <div class="progress-step">
+                    <div class="step-circle current"></div>
+                    <div class="step-text">
+                        <p>Ready for collection</p>
+                        <span>(Dec 1)</span>
+                    </div>
+                </div>
+
+                <div class="progress-step">
+                    <div class="step-circle"></div>
+                    <div class="step-text">
+                        <p>Completed</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="notifications" id="notifications">
+
+                <div class="notification-heading">
+                    <h2>Notifications:</h2>
+
+                    <button id="seeAll">
+                        See all <span>›</span>
+                    </button>
+                </div>
+
+                <div class="notification-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                        <path d="M10 21h4"/>
+                    </svg>
+                    <p>Your order is ready 2h ago</p>
+                </div>
+
+                <div class="extra-notifications" id="extraNotifications">
+                    <div class="notification-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                            <path d="M10 21h4"/>
+                        </svg>
+                        <p>Your order was confirmed</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <nav class="bottom-nav">
+
+            <button class="nav-item" data-page="Home">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 10 9-7 9 7"/>
+                    <path d="M5 9v12h14V9"/>
+                    <path d="M9 21v-8h6v8"/>
+                </svg>
+                <span>Home</span>
+            </button>
+
+            <button class="nav-item" data-page="Search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="10.5" cy="10.5" r="6.5"/>
+                    <path d="m16 16 5 5"/>
+                </svg>
+                <span>Search</span>
+            </button>
+
+            <button class="nav-item" data-page="Notifications">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                    <path d="M10 21h4"/>
+                </svg>
+                <span>Notifications</span>
+            </button>
+
+            <button class="nav-item" data-page="Profile">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <circle cx="12" cy="9" r="3.5"/>
+                    <path d="M5.5 20a7 7 0 0 1 13 0"/>
+                </svg>
+                <span>Profile</span>
+            </button>
+
+        </nav>
+
+    </div>
+
+    <script src="shahin.js"></script>
+</body>
+</html>

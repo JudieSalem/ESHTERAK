@@ -1,0 +1,282 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #202020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Berkshire Swash', cursive;
+    color: #000;
+}
+
+.phone {
+    width: 390px;
+    height: 844px;
+    max-width: calc(100vw - 24px);
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #aaa;
+}
+
+.header {
+    height: 125px;
+    min-height: 125px;
+    width: 100%;
+    background-color: #08BEC8;
+    border: 2px solid #0799C5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 23px;
+}
+
+.header h1 {
+    font-family: 'Berkshire Swash', cursive;
+    font-size: 36px;
+    font-weight: normal;
+}
+
+.top-bell {
+    width: 43px;
+    height: 43px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.top-bell svg {
+    width: 100%;
+    height: 100%;
+}
+
+.main-content {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.order-progress {
+    height: 215px;
+    min-height: 215px;
+    position: relative;
+    padding: 0 17px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.progress-line {
+    position: absolute;
+    left: 25px;
+    top: 24px;
+    bottom: 24px;
+    width: 2px;
+    background-color: #000;
+    z-index: 0;
+}
+
+.progress-step {
+    height: 25%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    gap: 10px;
+}
+
+.step-circle {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+}
+
+.step-circle.confirmed span {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.step-circle.current {
+    background-color: #000;
+}
+
+.step-text {
+    font-family: 'Berkshire Swash', cursive;
+    font-size: 15px;
+    line-height: 1.25;
+}
+
+.step-text p,
+.step-text span {
+    display: block;
+}
+
+.notifications {
+    padding: 10px 10px;
+}
+
+.notification-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 45px;
+    margin-bottom: 23px;
+}
+
+.notification-heading h2 {
+    font-family: 'Berkshire Swash', cursive;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.notification-heading button {
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-family: 'Berkshire Swash', cursive;
+    font-size: 25px;
+    cursor: pointer;
+    color: #000;
+}
+
+.notification-heading button span {
+    font-family: Arial, sans-serif;
+    font-size: 43px;
+    line-height: 1;
+}
+
+.notification-card {
+    width: 100%;
+    height: 68px;
+    background-color: #AD805D;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+}
+
+.notification-card svg {
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+}
+
+.notification-card p {
+    font-family: 'Berkshire Swash', cursive;
+    font-size: 18px;
+    text-align: center;
+}
+
+.extra-notifications {
+    display: none;
+    margin-top: 12px;
+}
+
+.extra-notifications.show {
+    display: block;
+}
+
+.bottom-nav {
+    width: 100%;
+    height: 90px;
+    min-height: 90px;
+    background-color: #fff;
+    border-top: 1px solid #ccc;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: auto;
+}
+
+.nav-item {
+    background: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    cursor: pointer;
+    color: #000;
+    font-family: 'Berkshire Swash', cursive;
+    min-width: 65px;
+}
+
+.nav-item svg {
+    width: 36px;
+    height: 36px;
+    stroke-width: 2;
+}
+
+.nav-item span {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.nav-item:hover {
+    color: #08BEC8;
+}
+
+@media (max-height: 700px) and (min-width: 500px) {
+    body {
+        align-items: flex-start;
+    }
+
+    .phone {
+        transform: scale(0.85);
+        transform-origin: top center;
+    }
+}
+
+@media (max-width: 410px) {
+    .phone {
+        width: 100%;
+        max-width: 100%;
+        height: 100vh;
+        height: 100dvh;
+    }
+}
+
+.nav-item {
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-item.active {
+    color: #08BEC8;
+    transform: translateY(-3px);
+}
+
+.nav-item:active {
+    transform: scale(0.92);
+}
+
+.nav-item:focus-visible {
+    outline: 2px solid #08BEC8;
+    outline-offset: 4px;
+}
