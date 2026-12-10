@@ -1,15 +1,21 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>ESHTERAK - Buy Together, Pay Less!</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+
+<body class="home-page">
+
 
     <header class="header">
+
         <div class="menu">☰</div>
 
         <div class="logo">
@@ -17,92 +23,204 @@
             <p>Buy Together, Pay Less!</p>
         </div>
 
-        <a href="register.html" class="profile">♙</a>
+        <a href="register.html" class="profile" aria-label="Profile">
+
+            <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 21C4 16.5 7.5 14 12 14S20 16.5 20 21"/>
+            </svg>
+
+        </a>
+
     </header>
+
 
     <main class="container">
 
+
+
         <div class="search-box">
+
             <span>⌕</span>
-            <input type="text" id="searchInput"
-                   placeholder="Search for products...">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for products..."
+            >
+
         </div>
+
+
+     
 
         <section class="categories">
 
             <button class="category" data-category="Groceries">
+
                 <span>🛒</span>
                 <small>Groceries</small>
+
             </button>
+
 
             <button class="category" data-category="Food">
+
                 <span>🍲</span>
                 <small>Food</small>
+
             </button>
+
 
             <button class="category" data-category="Household">
+
                 <span>🏠</span>
                 <small>Household</small>
+
             </button>
 
+
             <button class="category" data-category="More">
+
                 <span>•••</span>
                 <small>More</small>
+
             </button>
 
         </section>
+
+
+        
 
         <section class="orders">
 
             <div class="section-title">
+
                 <h3>Nearby Bulk Orders</h3>
+
                 <a href="#" id="seeAll">See all &gt;</a>
+
             </div>
 
-            <div class="order-card" data-name="Apples" data-category="Groceries">
+
+         
+
+            <div
+                class="order-card"
+                data-name="Apples"
+                data-category="Groceries"
+            >
+
                 <div class="apple">🍎</div>
 
                 <div class="order-info">
+
                     <h4>Apples (5kg)</h4>
+
                     <p>120 EGP</p>
+
                     <small>3/5 joined</small>
+
                 </div>
 
                 <span class="arrow">❯</span>
+
             </div>
 
-            <p id="noResults" hidden>No products found.</p>
+
+            <p id="noResults" hidden>
+                No products found.
+            </p>
 
         </section>
 
+
+       
+
         <button class="create-order" id="createOrder">
+
             Create an order
+
         </button>
+
 
     </main>
 
+
+    
+
     <nav class="bottom-nav">
-        <a href="index.html">
-            <span>⌂</span>
+
+
+        <!-- HOME -->
+
+        <a href="index.html" class="nav-item">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                <path d="M3 10.5L12 3L21 10.5V21H3V10.5Z"/>
+
+            </svg>
+
             <small>Home</small>
+
         </a>
 
-        <a href="#" id="searchNav">
-            <span>⌕</span>
+
+       
+        <a href="#" id="searchNav" class="nav-item">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                <circle cx="10.5" cy="10.5" r="7"/>
+
+                <path d="M16 16L22 22"/>
+
+            </svg>
+
             <small>Search</small>
+
         </a>
 
-        <a href="#" id="notifications">
-            <span>♧</span>
+
+
+        <a href="#" id="notifications" class="nav-item">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                <path d="M18 9A6 6 0 0 0 6 9C6 16 3 17 3 19H21C21 17 18 16 18 9Z"/>
+
+                <path d="M10 22H14"/>
+
+            </svg>
+
             <small>Notifications</small>
+
         </a>
 
-        <a href="register.html">
-            <span>♙</span>
+
+    
+
+        <a href="register.html" class="nav-item">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+                <circle cx="12" cy="8" r="4"/>
+
+                <path d="M4 21C4 16.5 7.5 14 12 14S20 16.5 20 21"/>
+
+            </svg>
+
             <small>Profile</small>
+
         </a>
+
+
     </nav>
 
+
     <script src="script.js"></script>
+
 </body>
+
 </html>
