@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reviews &amp; Ratings | Mazen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Macondo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mazen.css">
+</head>
+<body>
+
+  <main class="phone">
+    <header class="top-bar">
+      <a href="index.html" class="back" aria-label="Go back">&#8249;</a>
+      <h1>Reviews</h1>
+    </header>
+
+    <section class="content">
+
+      <!-- Product card -->
+      <article class="product-card">
+        <div class="product-img" role="img" aria-label="Milk carton">
+          <!-- To use your own picture: <img src="images/milk.png" alt="Milk carton"> -->
+          <span>&#129371;</span>
+        </div>
+        <div class="product-info">
+          <h2 id="productName">Milk (10L)</h2>
+          <div class="stars static" id="avgStars" aria-label="Average rating">★★★★★</div>
+          <small id="avgText">Loading rating…</small>
+        </div>
+      </article>
+
+      <!-- User rating -->
+      <section class="rating-box">
+        <p class="label">Your Rating:</p>
+        <div class="stars picker" id="starPicker" role="radiogroup" aria-label="Your rating">
+          <button type="button" class="star" data-value="1" aria-label="1 star">★</button>
+          <button type="button" class="star" data-value="2" aria-label="2 stars">★</button>
+          <button type="button" class="star" data-value="3" aria-label="3 stars">★</button>
+          <button type="button" class="star" data-value="4" aria-label="4 stars">★</button>
+          <button type="button" class="star" data-value="5" aria-label="5 stars">★</button>
+        </div>
+      </section>
+
+      <!-- Review form -->
+      <form id="reviewForm" novalidate>
+        <label for="reviewText" class="visually-hidden">Write a review</label>
+        <textarea id="reviewText" maxlength="200" placeholder="Write a review..."></textarea>
+        <div class="form-row">
+          <span id="charCount">0 / 200</span>
+          <span id="formMsg" role="status"></span>
+        </div>
+        <button type="submit" class="btn">Submit Review</button>
+      </form>
+
+    </section>
+
+    <!-- Reviews list (fills the leftover space) -->
+    <section class="reviews-section">
+      <div class="reviews-head">
+        <h3>Reviews <span id="reviewCount"></span></h3>
+        <select id="sortBy" aria-label="Sort reviews">
+          <option value="new">Newest</option>
+          <option value="high">Highest rated</option>
+          <option value="low">Lowest rated</option>
+        </select>
+      </div>
+      <ul id="reviewList" class="review-list"></ul>
+    </section>
+
+    <!-- Bottom menu: add your teammates' pages here so every page is reachable -->
+    <nav class="tab-bar" aria-label="Main menu">
+      <a href="index.html"><span>&#8962;</span>Home</a>
+      <a href="mazen.html" class="active" aria-current="page"><span>&#9733;</span>Reviews</a>
+      <!-- <a href="teammate1.html"><span>&#9679;</span>Name</a> -->
+      <a href="#"><span>&#9786;</span>Profile</a>
+    </nav>
+  </main>
+
+  <script src="mazen.js"></script>
+</body>
+</html>

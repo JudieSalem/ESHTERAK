@@ -1,0 +1,219 @@
+/* ===== mazen.css  – Reviews & Ratings page (fits one screen, no page scroll) ===== */
+:root {
+  --sky: #5fc9de;
+  --sky-dark: #3aa9c0;
+  --tan: #c99a5b;
+  --tan-dark: #b3844a;
+  --bg: #f3f3f1;
+  --ink: #1d1d1d;
+  --font: "Macondo", "Georgia", cursive, serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  font-family: var(--font);
+  font-size: 13px;
+  color: var(--ink);
+  background: #e4e7ea;
+  overflow: hidden;              /* the page itself never scrolls */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ----- phone-size container: always exactly one screen tall ----- */
+.phone {
+  width: 100%;
+  max-width: 340px;
+  height: 100vh;
+  height: 100dvh;
+  max-height: 720px;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+
+.top-bar {
+  flex: 0 0 auto;
+  background: var(--sky);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 0 0 10px 10px;
+}
+.top-bar h1 { font-size: 1.5rem; font-weight: 400; letter-spacing: .5px; }
+.back { font-size: 2rem; line-height: .7; transition: transform .2s; }
+.back:hover { transform: translateX(-4px); }
+
+.content { flex: 0 0 auto; padding: 8px 12px 0; }
+
+/* ----- product card ----- */
+.product-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--tan);
+  border-radius: 6px;
+  padding: 6px 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+  transition: transform .2s, box-shadow .2s;
+}
+.product-card:hover { transform: translateY(-2px); box-shadow: 0 6px 10px rgba(0,0,0,.25); }
+.product-img {
+  width: 36px; height: 50px;
+  background: #fff;
+  border-radius: 5px;
+  display: grid; place-items: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+.product-info h2 { font-size: 1.1rem; font-weight: 400; }
+.product-info small { font-size: .65rem; }
+
+/* ----- stars ----- */
+.stars { font-size: 1rem; letter-spacing: 1px; line-height: 1.1; }
+.stars.static { color: var(--ink); }
+
+.rating-box { margin-top: 6px; padding-left: 4px; display: flex; align-items: center; gap: 8px; }
+.rating-box .label { font-size: 1rem; }
+
+.picker { display: flex; gap: 0; }
+.star {
+  background: none; border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #bdbdbd;
+  cursor: pointer;
+  transition: transform .15s, color .15s;
+}
+.star.on { color: var(--ink); }
+.star:hover { transform: scale(1.2); }
+.star:focus-visible { outline: 3px solid var(--sky-dark); border-radius: 6px; }
+
+/* ----- form ----- */
+textarea {
+  display: block;
+  width: 100%;
+  height: 56px;
+  margin-top: 6px;
+  background: var(--tan);
+  border: 2px solid transparent;
+  border-radius: 5px;
+  padding: 6px 8px;
+  font-family: var(--font);
+  font-size: 1rem;
+  color: var(--ink);
+  resize: none;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+}
+textarea::placeholder { color: var(--ink); opacity: .85; }
+textarea:focus { outline: none; border-color: var(--ink); }
+
+.form-row {
+  display: flex; justify-content: space-between;
+  font-size: .7rem; padding: 2px 2px 0; min-height: 16px;
+}
+#formMsg.error { color: #b00020; }
+#formMsg.ok { color: #1b6e2d; }
+
+.btn {
+  width: 100%;
+  margin-top: 2px;
+  padding: 8px;
+  background: var(--tan);
+  border: none;
+  border-radius: 5px;
+  font-family: var(--font);
+  font-size: 1.1rem;
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2);
+  transition: background .2s, transform .2s;
+}
+.btn:hover { background: var(--tan-dark); transform: translateY(-2px); }
+.btn:active { transform: translateY(1px); }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+}
+
+/* ----- reviews list: takes the leftover space ----- */
+.reviews-section {
+  flex: 1 1 auto;
+  min-height: 0;                 /* lets it shrink instead of pushing the page */
+  display: flex;
+  flex-direction: column;
+  margin-top: 8px;
+  padding: 6px 12px 0;
+  border-top: 2px solid #d8d8d4;
+}
+.reviews-head { flex: 0 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.reviews-head h3 { font-size: .95rem; font-weight: 400; }
+.reviews-head select {
+  font-family: var(--font);
+  font-size: .7rem;
+  background: var(--tan);
+  border: none; border-radius: 5px;
+  padding: 3px 5px;
+}
+.review-list {
+  list-style: none;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;              /* only the small list scrolls if there are many reviews */
+  margin-top: 2px;
+}
+.review {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  gap: 0 8px;
+  padding: 5px 2px;
+  border-bottom: 1px solid #ddd;
+  transition: background .2s;
+}
+.review:hover { background: rgba(201,154,91,.15); }
+.avatar {
+  grid-row: 1 / span 3;
+  width: 28px; height: 28px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: .8rem;
+}
+.review .name { font-size: .85rem; }
+.review .when { font-size: .65rem; text-align: right; }
+.review .rate { font-size: .75rem; grid-column: 2 / 4; line-height: 1.1; }
+.review .text { grid-column: 2 / 4; font-size: .75rem; }
+.empty { text-align: center; padding: 8px; }
+
+/* ----- bottom menu ----- */
+.tab-bar {
+  flex: 0 0 auto;
+  display: flex; justify-content: space-around;
+  border-top: 2px solid #d8d8d4;
+  background: #fff;
+  padding: 4px 0 6px;
+}
+.tab-bar a {
+  display: flex; flex-direction: column; align-items: center;
+  font-size: .65rem; gap: 0;
+  padding: 2px 14px; border-radius: 8px;
+  transition: background .2s;
+}
+.tab-bar a span { font-size: 1.1rem; line-height: 1.1; }
+.tab-bar a:hover, .tab-bar a.active { background: var(--sky); }
+
+/* ----- real phones: fill the whole screen ----- */
+@media (max-width: 400px) {
+  .phone { max-width: 100%; max-height: none; border-radius: 0; box-shadow: none; }
+}
