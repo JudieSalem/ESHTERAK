@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESHTERAK - Search Orders</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="phone-page">
+
+    <div class="top-brown"></div>
+
+    <section class="search-panel">
+      <label class="search-box" for="orderSearch">
+
+        <svg class="search-icon" viewBox="0 0 64 64">
+          <circle cx="25" cy="25" r="18" fill="none" stroke="currentColor" stroke-width="7"></circle>
+          <path d="M39 39 L59 59" fill="none" stroke="currentColor" stroke-width="7"></path>
+        </svg>
+
+        <input
+          id="orderSearch"
+          type="search"
+          placeholder="Search Orders....."
+          autocomplete="off"
+        >
+
+      </label>
+    </section>
+
+    <nav class="categories">
+      <button class="category active" data-category="All">All</button>
+      <button class="category" data-category="Groceries">Groceries</button>
+      <button class="category" data-category="Food">Food</button>
+      <button class="category" data-category="HouseHold">HouseHold</button>
+    </nav>
+
+    <section class="orders" id="orders">
+
+      <article class="order-card"
+        data-name="Milk"
+        data-category="Groceries"
+        data-details="Milk (10 L) — 200 EGP — 6/10 joined">
+
+        <img class="product milk" src="milk.jpg" alt="Almarai milk carton">
+
+        <div class="product-info">
+          <h2>Milk (10 L)</h2>
+          <p>200 EGP</p>
+          <p>6/10 joined</p>
+        </div>
+
+        <button class="arrow">❯</button>
+      </article>
+
+      <article class="order-card banana-card"
+        data-name="Bananas"
+        data-category="Groceries"
+        data-details="Bananas (8KG) — 160 EGP — 2/8 joined">
+
+        <img class="product bananas" src="bananas.jpg" alt="Bananas">
+
+        <div class="product-info">
+          <h2>Bananas (8KG)</h2>
+          <p>160 EGP</p>
+          <p>2/8 joined</p>
+        </div>
+
+        <button class="arrow">❯</button>
+      </article>
+
+      <article class="order-card rice-card"
+        data-name="Rice"
+        data-category="Groceries"
+        data-details="Rice (10 KG) — 250 EGP — 5/10 joined">
+
+        <img class="product rice" src="rice.jpg" alt="Rice bag">
+
+        <div class="product-info">
+          <h2>Rice (10 KG)</h2>
+          <p>250 EGP</p>
+          <p>5/10 joined</p>
+        </div>
+
+        <button class="arrow">❯</button>
+      </article>
+
+      <p class="no-results" id="noResults" hidden>
+        No orders found.
+      </p>
+
+    </section>
+
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
