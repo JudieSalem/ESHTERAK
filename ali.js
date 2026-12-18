@@ -18,6 +18,11 @@ function updateCalculator() {
     yourCostElement.textContent = yourCost;
     othersCostElement.textContent = othersCost;
     finalTotalElement.textContent = yourCost + " EGP";
+    document.getElementById("totalPrice").textContent =
+    totalQuantity * pricePerUnit;
+
+document.getElementById("totalQuantity").textContent =
+    totalQuantity;
 }
 plusButton.addEventListener("click", function() {
     if (yourQuantity < totalQuantity) {
@@ -26,7 +31,7 @@ plusButton.addEventListener("click", function() {
     }
 });
 minusButton.addEventListener("click", function() {
-    if (yourQuantity > 0) {
+   if (yourQuantity > 1) {
         yourQuantity--;
         updateCalculator();
     }
